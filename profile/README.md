@@ -19,10 +19,6 @@ GenMat represents **Generative Artificial Intelligence with Advanced Mathematics
 
 We start with the problem, choose technology that fits the need, and focus on building solutions that are useful, reliable, and maintainable.
 
-## Explore Our Work
-
-Explore the repositories published by AI GenMat to learn about our projects, tools, and engineering work. Each repository provides its own project details and setup instructions where applicable.
-
 ## Connect With Us
 
 - **Website:** [aigenmat.com](https://aigenmat.com)
